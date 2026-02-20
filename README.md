@@ -71,3 +71,9 @@ The exercises use the following Python libraries:
 - **scikit-learn** — Utility functions and datasets.
 
 A GPU is recommended for Sessions 6-10 but not strictly required. [Google Colab](https://colab.research.google.com/) (free tier) provides a GPU runtime sufficient for all exercises.
+
+---
+
+## Additional Resources
+
+Browse the **[Resources](resources.md)** page for interactive explainers, video series, books, and tools that complement the sessions.
