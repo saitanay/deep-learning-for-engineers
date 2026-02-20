@@ -82,4 +82,4 @@ Browse the **[Resources](resources.md)** page for interactive explainers, video 
 
 ## Disclaimer
 
-This course content is AI-generated. I do not claim authorship of the material. It is shared as-is for educational purposes.
+This course content is AI-generated. I do not claim authorship of the material. These resources were curated to create some structure for a team upskilling program.
