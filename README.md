@@ -77,3 +77,9 @@ A GPU is recommended for Sessions 6-10 but not strictly required. [Google Colab]
 ## Additional Resources
 
 Browse the **[Resources](resources.md)** page for interactive explainers, video series, books, and tools that complement the sessions.
+
+---
+
+## Disclaimer
+
+This course content is AI-generated. I do not claim authorship of the material. It is shared as-is for educational purposes.
